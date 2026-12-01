@@ -1,5 +1,5 @@
 Comparing Deep Learning Object Detection Models on Cat Images
-MSBA 503 Take-Home Assignment, University of San Diego
+University of San Diego
 
 
 PROJECT OVERVIEW
