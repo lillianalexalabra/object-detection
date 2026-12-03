@@ -1,0 +1,4 @@
+model,avg_time_s,total_objects,total_cats,avg_objects_per_image,avg_confidence
+Faster R-CNN,1.043,22,15,2.0,0.908
+SSD300,0.188,13,11,1.182,0.896
+YOLOv8n,0.049,12,10,1.091,0.73
