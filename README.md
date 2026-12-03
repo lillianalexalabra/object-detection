@@ -35,7 +35,7 @@ The images are not uploaded to this repository. To reproduce the analysis, colle
     - other objects or people in the frame (furniture, a hand, a sofa)
     - indoor and outdoor settings, with blurred and busy backgrounds
     - several cats facing the camera (needed for the cat-face detector)
-- Where to get them: free-license stock photo sites such as Unsplash (unsplash.com) or Pexels (pexels.com).
+- Where to get them: the cat images used in this analysis were collected from a Google search.
 - Where to put them: a folder named exactly "images" in the same folder as the notebook.
 
 
